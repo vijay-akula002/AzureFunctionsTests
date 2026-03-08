@@ -1,0 +1,12 @@
+{
+    "IsEncrypted": false,
+    "Values": {
+        "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+        "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated"
+        ,
+        "Services__A__BackendURL": "http://HareKrishna:8088/mockAServiceBinding",
+        "Services__B__BackendURL": "http://HareKrishna:8088/mockBServiceBinding",
+        "Services__C__BackendURL": "http://HareKrishna:8088/mockCServiceBinding",
+        "Services__D__BackendURL": "http://HareKrishna:8088/mockDServiceBinding"
+    }
+}
